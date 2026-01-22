@@ -1,0 +1,10 @@
+{
+  "name": "static-app-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/static-app-e2e/src",
+  "tags": [],
+  "implicitDependencies": ["static-app"],
+  "// targets": "to see all targets run: nx show project static-app-e2e --web",
+  "targets": {}
+}
