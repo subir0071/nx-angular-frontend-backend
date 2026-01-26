@@ -1,0 +1,4 @@
+# .nxignore
+amplify/
+node_modules/
+dist/

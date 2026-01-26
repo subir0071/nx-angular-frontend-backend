@@ -13,10 +13,6 @@
         "../.amplify/generated/*"
       ]
     }
-  },
-  "include": [
-    "**/*.ts",
-    "../packages/shared-backend/**/*.ts" // Explicitly include the external function path
-  ]
+  }
 }
 

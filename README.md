@@ -94,3 +94,16 @@ And join the Nx community:
 - [Follow us on X](https://twitter.com/nxdevtools) or [LinkedIn](https://www.linkedin.com/company/nrwl)
 - [Our Youtube channel](https://www.youtube.com/@nxdevtools)
 - [Our blog](https://nx.dev/blog?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+
+
+Run from local
+NODE_OPTIONS="--no-webstorage" npx ampx sandbox
+
+npx ampx sandbox delete
+
+
+Start the frontend form-app
+npx nx serve form-app
+
+Start the frontend static-app
+npx nx serve static-app

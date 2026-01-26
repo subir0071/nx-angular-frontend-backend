@@ -4,6 +4,9 @@
   "license": "MIT",
   "scripts": {},
   "private": true,
+  "overrides": {
+    "zod": "3.23.3"
+  },
   "devDependencies": {
     "@angular-devkit/build-angular": "21.0.6",
     "@angular-devkit/core": "21.0.6",
