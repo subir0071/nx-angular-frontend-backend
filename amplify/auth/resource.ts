@@ -10,6 +10,11 @@ export const auth = defineAuth({
           issuerUrl: 'https://login.microsoftonline.com',
           clientId: secret('OIDC_CLIENT_ID'),
           clientSecret: secret('OIDC_CLIENT_SECRET'),
+          scopes: ['openid', 'email', 'profile'], 
+          // Optional: Map the Microsoft 'email' claim to the Cognito email attribute
+          attributeMapping: {
+            email: 'email'
+          }
         },
       ],
       logoutUrls: ['http://localhost:3000/', 'https://main.ddof90ratupd1.amplifyapp.com/'],
