@@ -1,11 +1,19 @@
-import { defineAuth } from '@aws-amplify/backend';
+import { defineAuth, secret } from '@aws-amplify/backend';
 
-/**
- * Define and configure your auth resource
- * @see https://docs.amplify.aws/gen2/build-a-backend/auth
- */
 export const auth = defineAuth({
   loginWith: {
     email: true,
+    externalProviders: {
+      oidc: [
+        {
+          name: 'MicrosoftEntra', // Must match the name you used in the Cognito Console
+          issuerUrl: 'https://login.microsoftonline.com',
+          clientId: secret('OIDC_CLIENT_ID'),
+          clientSecret: secret('OIDC_CLIENT_SECRET'),
+        },
+      ],
+      logoutUrls: ['http://localhost:3000/', 'https://main.ddof90ratupd1.amplifyapp.com/'],
+      callbackUrls: ['http://localhost:3000/', 'https://main.ddof90ratupd1.amplifyapp.com'],
+    },
   },
 });
