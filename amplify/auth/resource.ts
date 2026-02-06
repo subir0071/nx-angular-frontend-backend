@@ -13,7 +13,10 @@ export const auth = defineAuth({
           scopes: ['openid', 'email', 'profile'], 
           // Optional: Map the Microsoft 'email' claim to the Cognito email attribute
           attributeMapping: {
-            email: 'email'
+            email: 'email',
+            custom: {
+              'entra_roles' : 'roles', // Map 'roles' claim to a custom attribute 'entra_roles'
+            }
           }
         },
       ],
