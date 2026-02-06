@@ -107,3 +107,7 @@ npx nx serve form-app
 
 Start the frontend static-app
 npx nx serve static-app
+
+## Build Front ends in local
+- npx nx build form-app
+-npx nx build static-app
