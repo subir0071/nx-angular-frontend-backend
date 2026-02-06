@@ -17,8 +17,8 @@ export const auth = defineAuth({
           }
         },
       ],
-      logoutUrls: ['http://localhost:3000/', 'https://main.d2jo168x6sosoe.amplifyapp.com/'],
-      callbackUrls: ['http://localhost:3000/', 'https://main.d2jo168x6sosoe.amplifyapp.com'],
+      logoutUrls: [ 'https://main.d2jo168x6sosoe.amplifyapp.com/'],
+      callbackUrls: ['https://main.d2jo168x6sosoe.amplifyapp.com'],
     },
   },
 });
