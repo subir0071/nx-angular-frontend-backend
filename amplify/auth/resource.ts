@@ -7,7 +7,7 @@ export const auth = defineAuth({
       oidc: [
         {
           name: 'MicrosoftEntra', // Must match the name you used in the Cognito Console
-          issuerUrl: 'https://login.microsoftonline.com',
+          issuerUrl: 'https://login.microsoftonline.com/common/v2.0',
           clientId: secret('OIDC_CLIENT_ID'),
           clientSecret: secret('OIDC_CLIENT_SECRET'),
           scopes: ['openid', 'email', 'profile'], 
